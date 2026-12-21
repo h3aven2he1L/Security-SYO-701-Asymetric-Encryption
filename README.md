@@ -35,17 +35,21 @@ openssl pkeyutl -decrypt -inkey private.key -in encrypted_info.bin -out decrypte
 
 ## My Lab results:
 ### Generating key-pair
-<img width="1920" height="951" alt="Screenshot (30)" src="https://github.com/user-attachments/assets/59a21963-ffdf-4459-9ad5-b937d276bf9e" />
+<img width="1920" height="951" alt="Screenshot_30" src="https://github.com/user-attachments/assets/2423f765-4002-486f-8c45-d3a540550c75" />
+
 
 ### Public-key extraction
-<img width="1920" height="957" alt="Screenshot (31)" src="https://github.com/user-attachments/assets/03f9f010-ba29-4cec-a5a1-4da7e597cf21" />
+<img width="1920" height="957" alt="Screenshot_31" src="https://github.com/user-attachments/assets/c918de27-202b-4555-8db5-444ea5755471" />
+
 
 ### Creation of text file info.txt
-<img width="1920" height="947" alt="Screenshot (32)" src="https://github.com/user-attachments/assets/f6d6deda-e7e9-47c7-baff-8b26b33265b0" />
+<img width="1920" height="947" alt="Screenshot_32" src="https://github.com/user-attachments/assets/2a2f6302-6b2c-471b-8b96-33aa2dfbe360" />
+
 
 ### Encrypting info.txt
-<img width="1920" height="951" alt="Screenshot (33)" src="https://github.com/user-attachments/assets/8427bad7-2e2d-432e-bf82-b7d19566b24c" />
+<img width="1920" height="951" alt="Screenshot_33" src="https://github.com/user-attachments/assets/f28da89a-5709-4d3e-a715-d964cdeff02b" />
+
 
 ### Decrypting the encrypted .bin file
-<img width="1920" height="941" alt="Screenshot (34)" src="https://github.com/user-attachments/assets/d13e0a1c-85f0-4741-9576-2c13f2c11656" />
+<img width="1920" height="941" alt="Screenshot_34" src="https://github.com/user-attachments/assets/c05f2fa7-9187-41ea-8974-e98c6ec363ad" />
 
